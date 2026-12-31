@@ -1,0 +1,6 @@
+{
+  "name": "PinPilot AI",
+  "description": "Universal, zero-cost AI-powered Pinterest marketing and automation platform with multi-provider AI adapters, MCP tool orchestration, skill chaining, WordPress and Pinterest integrations, and DAG workflow execution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
